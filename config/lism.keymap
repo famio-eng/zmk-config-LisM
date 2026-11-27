@@ -55,13 +55,19 @@
         /* screenshot_mac等と同様にコンパイル済みコンボとして実装。16+18=F10はランタイムのまま */
         /* (レイヤー制限なしで競合しないため)。書き込み前にFamiがDYAのPrevious/Forward/ */
         /* Mac Previous/Mac Forwardの4つ(ランタイムコンボ)を削除する予定。 */
-        mac_back { bindings = <&kp LC(LEFT)>; key-positions = <16 17>; layers = <MAC>; };
-        mac_forward { bindings = <&kp LC(RIGHT)>; key-positions = <17 18>; layers = <MAC>; };
+        /* 2026-11-27: J(16)/K(17)はMouse Layerへのlayer-tap(&lt 1)で、隣接かつ"jk"/"kl"のように */
+        /* 普通の文章でも続けて打ちやすい並びのため、既定の50msタイムアウトだと誤判定・誤発火が */
+        /* 起きやすい。timeout-msを90msに緩め、require-prior-idle-ms=150msで「直前に別の文字を */
+        /* 連打していない間(ポーズ)」だけコンボ判定を有効にする。&lt側のrequire-prior-idle-ms(7ed1a3e、 */
+        /* 同じ150ms)はコンボが不成立だった後のJ/K単体のhold-tap判定にのみ効くので、こことは */
+        /* 別の仕組み・別のタイマーであり、コンボの成立自体を妨げない。 */
+        mac_back { bindings = <&kp LC(LEFT)>; key-positions = <16 17>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        mac_forward { bindings = <&kp LC(RIGHT)>; key-positions = <17 18>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         /* Mac以外(screenshot_mac/hankaku_zenkaku_macと同じ位置だが対象レイヤーがMac Layerを除く全レイヤーで排他) */
         screenshot_win_combo { bindings = <&kp PRINTSCREEN>; key-positions = <3 4>; layers = <0 1 2 3 4 5 7>; };
         hanzen_win_combo { bindings = <&kp GRAVE>; key-positions = <12 13>; layers = <0 1 2 3 4 5 7>; };
-        win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5 7>; };
-        win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5 7>; };
+        win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5 7>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5 7>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         emoji_combo { bindings = <&kp LG(DOT)>; key-positions = <1 3>; };
         tab_combo { bindings = <&kp TAB>; key-positions = <11 12>; };
         mo_scroll_combo { bindings = <&mo 5>; key-positions = <36 37>; };
