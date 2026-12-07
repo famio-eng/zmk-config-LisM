@@ -49,8 +49,11 @@
 		y-codes = <INPUT_REL_Y>;
 		xy-to-scroll-enabled;
 		// 2026-11-19: 実機のDYA Studio「🎯 Trackball Tuning」(2026-10-27時点)の設定値を
-		// settings_resetで消えないよう既定値として焼き込み。スケーリング0.12x(=3/25)、Y軸反転ON。
-		scale-multiplier = <3>;
-		scale-divisor = <25>;
+		// settings_resetで消えないよう既定値として焼き込み(当初0.12x=3/25)。
+		// 2026-12-07: Fami/Anuviliaと合意の上、Macでスクロールが速すぎる(Win側はほぼ許容範囲)
+		// との報告を受け、第1案として0.10x(=1/10)に控えめに下げる。Win側を遅くしすぎないよう、
+		// 下げ幅を小さく抑えた。これでも速い場合は次善案の0.08x(=2/25)を検討。
+		scale-multiplier = <1>;
+		scale-divisor = <10>;
 		y-invert;
 };
