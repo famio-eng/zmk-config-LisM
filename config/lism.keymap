@@ -95,6 +95,9 @@
         emoji_combo { bindings = <&kp LG(DOT)>; key-positions = <1 3>; };
         tab_combo { bindings = <&kp TAB>; key-positions = <11 12>; };
         mo_scroll_combo { bindings = <&mo 5>; key-positions = <36 37>; };
+        /* 2026-11-30: 実機でDYA Studioのランタイムコンボとして追加・有効化済み(全レイヤー)。 */
+        /* settings_reset後も消えないようコンパイル済みコンボとして焼き込む。 */
+        f10_combo { bindings = <&kp F10>; key-positions = <16 18>; };
     };
 };
 
@@ -167,13 +170,17 @@
         /* (gitには存在しなかった実際の使用中キーマップ)が消失したため、過去セッションの */
         /* スクリーンショットを基にdefault/Number/Device Layerを実機の配置に復元。 */
         /* 詳細はdocs/restore-2026-11-19/ のスクショと変更報告を参照。 */
+        /* 2026-11-30: Keyboard Abyss書き出し(lism-2026-11-30.keymap)で確認した実機との差分を反映。 */
+        /* pos29: RS(SLASH)→LS(SLASH)(左右Shift不統一を解消、他の2箇所と揃える)。 */
+        /* pos40: &mt LS(DOT) DOT(pos28と重複していた誤り)→&kp LC(LS(M))(実機で割り当て済み)。 */
+        /* pos41: &mo 4(Device Layer)→&mo 5(Scroll Layer、実機の現在の割り当て)。 */
         default_layer {
             display-name = "Default Layer";
             bindings = <
                 &lt 4 Q          &kp W              &kp E                 &kp R                   &kp T                                                  &kp Y          &kp U            &kp I              &kp O               &lt 4 P
                 &kp A            &kp S              &kp D                 &kp F                   &kp G                                                  &kp H          &lt 1 J          &lt 1 K            &kp L               &lt 5 BACKSPACE
-                &mt LSHIFT Z     &kp X              &kp C                 &kp V                   &kp B                                                  &kp N          &kp M            &mt LS(COMMA) COMMA &mt LS(DOT) DOT    &mt RS(SLASH) SLASH
-                &kp LCTRL        &kp LGUI           &kp LALT              &kp UP                  &kp LSHIFT        &kp LCTRL           &lt 2 ENTER      &lt 3 SPACE    &none            &none              &mt LS(DOT) DOT     &mo 4
+                &mt LSHIFT Z     &kp X              &kp C                 &kp V                   &kp B                                                  &kp N          &kp M            &mt LS(COMMA) COMMA &mt LS(DOT) DOT    &mt LS(SLASH) SLASH
+                &kp LCTRL        &kp LGUI           &kp LALT              &kp UP                  &kp LSHIFT        &kp LCTRL           &lt 2 ENTER      &lt 3 SPACE    &none            &none              &kp LC(LS(M))       &mo 5
                                                     &kp LEFT              &kp DOWN                &kp RIGHT                                              &none          &none            &none
             >;
             sensor-bindings = <&rsr_scrl &rsr_scrl>;
@@ -183,12 +190,14 @@
            mouse-layer-2026-09-30.png)どおりに修正。旧git版はpos18/19にSCRL_UP/SCRL_DOWNが
            入っており、一時レイヤーでMouse Layerが有効な間にScrollレイヤーアクセスキー
            (pos19 = lt 5 BACKSPACE)を押すとスクロールダウン連打になってしまっていた。 */
+        /* 2026-11-30: Keyboard Abyss書き出しで確認。pos6,7のLS(RG(LEFT/RIGHT))とpos27,28の */
+        /* UP/RIGHTは実機では&transに戻されていた(Studioでのライブ編集、理由未確認)ので揃える。 */
         layer_1 {
             display-name = "Mouse Layer";
             bindings = <
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans         &kp LS(RG(LEFT)) &kp LS(RG(RIGHT))  &mkp MB3            &trans
+                &trans           &trans             &trans                &trans                  &trans                                                 &trans         &trans           &trans             &mkp MB3            &trans
                 &mkp MB5         &trans             &trans                &trans                  &trans                                                 &trans         &mkp MB1         &mkp MB2           &msc SCRL_UP        &trans
-                &mkp MB4         &trans             &trans                &trans                  &trans                                                 &trans         &mkp MB3         &kp UP             &kp RIGHT           &trans
+                &mkp MB4         &trans             &trans                &trans                  &trans                                                 &trans         &mkp MB3         &trans             &trans              &trans
                 /* この位置はDefault LayerのDevice Layerアクセスキー(row4右端)と共有。 */
                 /* Mouse Layerがアクティブな間にこのキーを押すとLG(W)(Win+W=ウィジェット)が */
                 /* 優先されてDevice Layerに入れなくなるため、&transにしてDevice Layer */
@@ -240,13 +249,15 @@
         };
 
         /* 2026-11-19: 実機では「Scroll」という表示名。gitの旧表示名「Brank Layer」から変更。 */
-        /* このレイヤー自体のキー割当はスクショが無く未確認(全trans=現状維持)。Famiに確認要。 */
+        /* 2026-11-30: Keyboard Abyss書き出し(lism-2026-11-30.keymap)で確認した実機の割当を反映。 */
+        /* 右手上段(Y/U/I相当)にLG(UP)/LG(LEFT)/LG(RIGHT)、3段目(N/M/,相当)にLG(DOWN)/ */
+        /* LS(LG(LEFT))/LS(LG(RIGHT))(Mac想定のウィンドウ移動/スナップ用ショートカット)。他はtrans。 */
         layer_5 {
             display-name = "Scroll";
             bindings = <
+                &trans           &trans             &trans                &trans                  &trans                                                 &kp LG(UP)   &kp LG(LEFT)     &kp LG(RIGHT)      &trans              &trans
                 &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
+                &trans           &trans             &trans                &trans                  &trans                                                 &kp LG(DOWN) &kp LS(LG(LEFT)) &kp LS(LG(RIGHT))  &trans              &trans
                 &trans           &trans             &trans                &trans                  &trans            &trans              &trans           &trans       &trans           &trans             &trans              &trans
                                                     &trans                &trans                  &trans                                                 &trans       &trans           &trans
             >;

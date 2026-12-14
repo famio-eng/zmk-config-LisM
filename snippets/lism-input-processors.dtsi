@@ -56,8 +56,9 @@
      * processor-label is at most 7 characters (8 with the terminating NUL).
      */
     /*
-     * スクロール倍率・対象レイヤーはFami/Anuviliaの既存設定からの移植(8cf53c8時点)。
-     * スケーリング0.10x(=1/10、2026-12-07にMacで速すぎるため3/25=0.12xから控えめに低減)、
+     * スクロール倍率・対象レイヤーはFami/Anuviliaの既存設定からの移植。
+     * スケーリング0.12x(=3/25)。2026-12-07にMacで速すぎるため一時的に1/10へ下げたが、
+     * 2026-12-14時点の実機DYA Studio設定では3/25=0.12xに戻っているため、そちらを採用。
      * Y軸反転ON、対象レイヤーはFamiのScrollレイヤー(layer 5、bitmask 0x20)。
      */
     scroll_runtime_input_processor_central: scroll_runtime_input_processor_central {
@@ -66,8 +67,8 @@
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
-        scale-multiplier = <1>;
-        scale-divisor = <10>;
+        scale-multiplier = <3>;
+        scale-divisor = <25>;
         rotation-degrees = <0>;
         track-remainders;
         xy-to-scroll-enabled;
@@ -87,8 +88,8 @@
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
-        scale-multiplier = <1>;
-        scale-divisor = <10>;
+        scale-multiplier = <3>;
+        scale-divisor = <25>;
         rotation-degrees = <0>;
         track-remainders;
         xy-to-scroll-enabled;
