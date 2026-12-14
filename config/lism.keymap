@@ -1,7 +1,5 @@
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 200
 #define MAC 6
-#define MAC_NUMBER 7
-#define MAC_MARK 8
 
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
@@ -48,20 +46,6 @@
 };
 
 / {
-    conditional_layers {
-        compatible = "zmk,conditional-layers";
-        mac_number_layer {
-            if-layers = <MAC 2>;
-            then-layer = <MAC_NUMBER>;
-        };
-        mac_mark_layer {
-            if-layers = <MAC 3>;
-            then-layer = <MAC_MARK>;
-        };
-    };
-};
-
-/ {
     combos {
         compatible = "zmk,combos";
         /* DYA Studioのランタイムコンボはレイヤー判定が効かないため、Mac専用スクショは */
@@ -88,10 +72,10 @@
         mac_back { bindings = <&kp LC(LEFT)>; key-positions = <16 17>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         mac_forward { bindings = <&kp LC(RIGHT)>; key-positions = <17 18>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         /* Mac以外(screenshot_mac/hankaku_zenkaku_macと同じ位置だが対象レイヤーがMac Layerを除く全レイヤーで排他) */
-        screenshot_win_combo { bindings = <&kp PRINTSCREEN>; key-positions = <3 4>; layers = <0 1 2 3 4 5 7>; };
-        hanzen_win_combo { bindings = <&kp GRAVE>; key-positions = <12 13>; layers = <0 1 2 3 4 5 7>; };
-        win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5 7>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
-        win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5 7>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        screenshot_win_combo { bindings = <&kp PRINTSCREEN>; key-positions = <3 4>; layers = <0 1 2 3 4 5>; };
+        hanzen_win_combo { bindings = <&kp GRAVE>; key-positions = <12 13>; layers = <0 1 2 3 4 5>; };
+        win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         emoji_combo { bindings = <&kp LG(DOT)>; key-positions = <1 3>; };
         tab_combo { bindings = <&kp TAB>; key-positions = <11 12>; };
         mo_scroll_combo { bindings = <&mo 5>; key-positions = <36 37>; };
@@ -268,30 +252,6 @@
             bindings = <
                 &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
                 &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans            &trans              &trans           &trans       &trans           &trans             &trans              &trans
-                                                    &trans                &trans                  &trans                                                 &trans       &trans           &trans
-            >;
-        };
-
-        layer_7 {
-            display-name = "Mac Number Override";
-            bindings = <
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
-                &trans           &trans             &trans                &trans                  &trans            &trans              &trans           &kp LG(SPACE)  &trans           &trans             &trans              &trans
-                                                    &trans                &trans                  &trans                                                 &trans       &trans           &trans
-            >;
-        };
-
-        /* 2026-11-19: LiNEA40のMAC_MARKレイヤーを移植。MacモードかつMark Layer中のみ、 */
-        /* j_under/j_yen/j_pipeの3箇所だけをMac向けの出力に上書きする(conditional-layers)。 */
-        layer_8 {
-            display-name = "Mac Mark Override";
-            bindings = <
-                &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &kp INT1           &trans              &kp LA(Y)
-                &trans           &kp LS(INT3)       &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
                 &trans           &trans             &trans                &trans                  &trans                                                 &trans       &trans           &trans             &trans              &trans
                 &trans           &trans             &trans                &trans                  &trans            &trans              &trans           &trans       &trans           &trans             &trans              &trans
                                                     &trans                &trans                  &trans                                                 &trans       &trans           &trans
