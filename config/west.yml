@@ -54,9 +54,11 @@ manifest:
     - name: zmk-feature-device-info
       remote: cormoran
       revision: main
+    # 2026-12-15: cormoran main (d9490e7) + fix: 完成したコンボを選ぶ時にレイヤーを確認する
+    # (同じキーのMac用/Win用コンボで、スロット番号の小さい方が常に発動していた)
     - name: zmk-feature-runtime-combo
-      remote: cormoran
-      revision: main
+      remote: famio-eng
+      revision: d1d4ece535b3820a184479743d84623db229e6e1
       import: true
     - name: zmk-feature-runtime-macro
       remote: cormoran
