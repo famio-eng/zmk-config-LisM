@@ -417,6 +417,8 @@ combos:
 - p: [17, 18]
   k: AC FORWARD
   l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
+- p: [16, 18]
+  k: F10
 - p: [0, 1]
   k: $$mdi:keyboard-esc$$
 - p: [8, 9]
@@ -431,5 +433,3 @@ combos:
   k: $$mdi:keyboard-tab$$
 - p: [36, 37]
   k: Scroll
-- p: [16, 18]
-  k: F10

@@ -444,42 +444,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 308)" class="layer-Mouse Layer">
@@ -701,42 +701,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 616)" class="layer-Number Layer">
@@ -957,42 +957,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 924)" class="layer-Mark Layer">
@@ -1211,42 +1211,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1232)" class="layer-Device Layer">
@@ -1458,42 +1458,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1540)" class="layer-Scroll">
@@ -1711,42 +1711,42 @@ path.combo { stroke: #7f7f7f; }
 </text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1848)" class="layer-Mac Layer">
@@ -1963,42 +1963,42 @@ path.combo { stroke: #7f7f7f; }
 <use href="#mdi:arrow-right-bold" xlink:href="#mdi:arrow-right-bold" x="607" y="75" height="18" width="18.0" class="combo tap glyph mdi:arrow-right-bold"/>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-5">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-8">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-9">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-10">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-11">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-6">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-9">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-10">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-11">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 2156)" class="layer-Mac Mark Override">
@@ -2198,42 +2198,42 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g class="combo combopos-0">
-<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
-</g>
-<g class="combo backspace combopos-1">
-<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
-<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
-</g>
-<g class="combo combopos-2">
-<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
-<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
-</g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
-<text x="560" y="28" class="combo tap">Ins</text>
-</g>
-<g class="combo combopos-4">
-<path d="M140,28 l-37,0" class="combo"/>
-<path d="M140,28 l37,0" class="combo"/>
-<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
-<text x="140" y="28" class="combo tap">Gui+.</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
-<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-6">
-<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
-<a href="#Scroll">
-<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
-</a></g>
-<g class="combo combopos-7">
 <path d="M588,84 l-37,0" class="combo"/>
 <path d="M588,84 l37,0" class="combo"/>
 <rect rx="6" ry="6" x="574" y="71" width="28" height="26" class="combo"/>
 <text x="588" y="84" class="combo tap">F10</text>
 </g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="42" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-esc" xlink:href="#mdi:keyboard-esc" x="47" y="19" height="18" width="18.0" class="combo tap glyph mdi:keyboard-esc"/>
+</g>
+<g class="combo backspace combopos-2">
+<rect rx="6" ry="6" x="658" y="15" width="28" height="26" class="combo backspace"/>
+<use href="#mdi:backspace" xlink:href="#mdi:backspace" x="663" y="19" height="18" width="18.0" class="combo backspace tap glyph mdi:backspace"/>
+</g>
+<g class="combo combopos-3">
+<rect rx="6" ry="6" x="602" y="15" width="28" height="26" class="combo"/>
+<use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="607" y="19" height="18" width="18.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
+</g>
+<g class="combo combopos-4">
+<rect rx="6" ry="6" x="546" y="15" width="28" height="26" class="combo"/>
+<text x="560" y="28" class="combo tap">Ins</text>
+</g>
+<g class="combo combopos-5">
+<path d="M140,28 l-37,0" class="combo"/>
+<path d="M140,28 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="126" y="15" width="28" height="26" class="combo"/>
+<text x="140" y="28" class="combo tap">Gui+.</text>
+</g>
+<g class="combo combopos-6">
+<rect rx="6" ry="6" x="98" y="71" width="28" height="26" class="combo"/>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="103" y="75" height="18" width="18.0" class="combo tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<a href="#Scroll">
+<text x="448" y="196" class="combo tap layer-activator">Scroll</text>
+</a></g>
 </g>
 </g>
 <text x="758.0" y="2492.0" class="footer">LisM KEYMAPS | Created with keymap-drawer</text></svg>
