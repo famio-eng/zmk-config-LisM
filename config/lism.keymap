@@ -84,12 +84,15 @@
         hanzen_win_combo { bindings = <&kp GRAVE>; key-positions = <12 13>; layers = <0 1 2 3 4 5>; };
         win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
         win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        /* 2026-12-15: F10(J+L)はランタイムコンボへ移したら実機で発動しなくなった(J/K/Lを共有する */
+        /* 戻る・進むコンボ=静的と、判定の仕組みが分かれたためと推定)。11/30時点と同じ静的に戻す。 */
+        f10_combo { bindings = <&kp F10>; key-positions = <16 18>; };
     };
 };
 
 / {
     /*
-     * 2026-12-15: 全レイヤー共通の単純なコンボ8個を、静的zmk,combosからランタイムコンボの
+     * 2026-12-15: 全レイヤー共通の単純なコンボ8個(F10は同日静的へ戻したので現在7個)を、静的zmk,combosからランタイムコンボの
      * 既定値(cormoran,runtime-combo-defaults)へ移した。4mple Keeb Studio / DYA Studioに表示・編集でき、
      * 設定消去後もこの既定値に戻る。Mac/Win別の8個(layers指定あり)は、ランタイムコンボがdefault-layer
      * (&df DF_SEL)のレイヤー判定を拾えない(2026-11-20確認)ため上のzmk,combosに残す。
@@ -105,7 +108,6 @@
         combo_emoji { display-name = "Emoji"; key-positions = <1 3>; bindings = <&kp LG(DOT)>; };
         combo_tab { display-name = "Tab"; key-positions = <11 12>; bindings = <&kp TAB>; };
         combo_scroll { display-name = "Scroll"; key-positions = <36 37>; bindings = <&mo 5>; };
-        combo_f10 { display-name = "F10"; key-positions = <16 18>; bindings = <&kp F10>; };
     };
 };
 
