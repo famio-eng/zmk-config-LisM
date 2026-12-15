@@ -393,32 +393,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [3, 4]
-  k: Ctl+Sft+Gui+4
-  l: [Mac Layer]
-- p: [12, 13]
-  k: Gui+$$mdi:keyboard-space$$
-  l: [Mac Layer]
-- p: [16, 17]
-  k: Ctl+$$mdi:arrow-left-bold$$
-  l: [Mac Layer]
-- p: [17, 18]
-  k: Ctl+$$mdi:arrow-right-bold$$
-  l: [Mac Layer]
-- p: [3, 4]
-  k: PRINTSCREEN
-  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
-- p: [12, 13]
-  k: '`'
-  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
-- p: [16, 17]
-  k: AC BACK
-  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
-- p: [17, 18]
-  k: AC FORWARD
-  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
-- p: [16, 18]
-  k: F10
 - p: [0, 1]
   k: $$mdi:keyboard-esc$$
 - p: [8, 9]
@@ -433,3 +407,29 @@ combos:
   k: $$mdi:keyboard-tab$$
 - p: [36, 37]
   k: Scroll
+- p: [16, 18]
+  k: F10
+- p: [3, 4]
+  k: Ctl+Sft+Gui+4
+  l: [Mac Layer]
+- p: [3, 4]
+  k: PRINTSCREEN
+  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
+- p: [12, 13]
+  k: Gui+$$mdi:keyboard-space$$
+  l: [Mac Layer]
+- p: [12, 13]
+  k: '`'
+  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
+- p: [16, 17]
+  k: Ctl+$$mdi:arrow-left-bold$$
+  l: [Mac Layer]
+- p: [17, 18]
+  k: Ctl+$$mdi:arrow-right-bold$$
+  l: [Mac Layer]
+- p: [16, 17]
+  k: AC BACK
+  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
+- p: [17, 18]
+  k: AC FORWARD
+  l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
