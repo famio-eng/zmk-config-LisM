@@ -10,6 +10,8 @@ manifest:
       url-base: https://github.com/4mplelab
     - name: cormoran
       url-base: https://github.com/cormoran
+    - name: famio-eng
+      url-base: https://github.com/famio-eng
   projects:
     # ZeroShift: persistent expansion-socket module selection (MIT)
     # 4mplelab fork of te9no/zmk-feature-zeroshift: adds Studio unlock requirement
@@ -38,9 +40,12 @@ manifest:
       remote: cormoran
       # main @ 2026-07-06 (zmk-v0.4.0.0 tag not published yet for this module)
       revision: main
+    # 2026-12-15: cormoran main (decf628) + fix: a protected key press on the temp-layer
+    # (mouse click etc.) also extends the automouse deactivation timer (8/20 c7a2ad9, reapplied).
+    # Dropped by accident when west.yml was synced to 4mple official during the v2.1.1 migration.
     - name: zmk-module-runtime-input-processor
-      remote: cormoran
-      revision: main
+      remote: famio-eng
+      revision: 5acd3df75506e1f52c85525dce36b7f664f0ca84
     - name: zmk-behavior-runtime-sensor-rotate
       remote: cormoran
       # main @ 2026-07-05 (zmk-v0.4.0.0 tag not published yet for this module)
