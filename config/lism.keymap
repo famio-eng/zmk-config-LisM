@@ -58,44 +58,11 @@
 };
 
 / {
-    combos {
-        compatible = "zmk,combos";
-        /* DYA Studioのランタイムコンボはレイヤー判定が効かないため、Mac専用スクショは */
-        /* コンパイル済みの通常ZMKコンボとして実装(R+T、Mac Layer時のみ) */
-        screenshot_mac { bindings = <&kp LC(LS(LG(N4)))>; key-positions = <3 4>; layers = <MAC>; };
-        hankaku_zenkaku_mac { bindings = <&kp LG(SPACE)>; key-positions = <12 13>; layers = <MAC>; };
-
-        /* 2026-11-19: NVS破損からの復旧にあたり、実機のDYA Studioランタイムコンボ13個のうち */
-        /* Mac専用2個(上記で既存)を除く11個をコンパイル済みコンボとして焼き込み(settings_reset後も消えないように) */
-        /* 2026-11-20: ランタイムコンボのレイヤー判定がdefault-layer(&df DF_SEL経由のMacモード)を */
-        /* 正しく拾えず、Mac専用のレイヤー制限付きランタイムコンボ(16+17/17+18)が発動しないと判明。 */
-        /* screenshot_mac等と同様にコンパイル済みコンボとして実装。16+18=F10はランタイムのまま */
-        /* (レイヤー制限なしで競合しないため)。 */
-        /* 2026-11-27: J(16)/K(17)はMouse Layerへのlayer-tap(&lt 1)で、隣接かつ"jk"/"kl"のように */
-        /* 普通の文章でも続けて打ちやすい並びのため、既定の50msタイムアウトだと誤判定・誤発火が */
-        /* 起きやすい。timeout-msを90msに緩め、require-prior-idle-ms=150msで「直前に別の文字を */
-        /* 連打していない間(ポーズ)」だけコンボ判定を有効にする。&lt側のrequire-prior-idle-ms( */
-        /* 同じ150ms)はコンボが不成立だった後のJ/K単体のhold-tap判定にのみ効くので、こことは */
-        /* 別の仕組み・別のタイマーであり、コンボの成立自体を妨げない。 */
-        mac_back { bindings = <&kp LC(LEFT)>; key-positions = <16 17>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
-        mac_forward { bindings = <&kp LC(RIGHT)>; key-positions = <17 18>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
-        /* Mac以外(screenshot_mac/hankaku_zenkaku_macと同じ位置だが対象レイヤーがMac Layerを除く全レイヤーで排他) */
-        screenshot_win_combo { bindings = <&kp PRINTSCREEN>; key-positions = <3 4>; layers = <0 1 2 3 4 5>; };
-        hanzen_win_combo { bindings = <&kp GRAVE>; key-positions = <12 13>; layers = <0 1 2 3 4 5>; };
-        win_back { bindings = <&kp C_AC_BACK>; key-positions = <16 17>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
-        win_forward { bindings = <&kp C_AC_FORWARD>; key-positions = <17 18>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
-        /* 2026-12-15: F10(J+L)はランタイムコンボへ移したら実機で発動しなくなった(J/K/Lを共有する */
-        /* 戻る・進むコンボ=静的と、判定の仕組みが分かれたためと推定)。11/30時点と同じ静的に戻す。 */
-        f10_combo { bindings = <&kp F10>; key-positions = <16 18>; };
-    };
-};
-
-/ {
     /*
-     * 2026-12-15: 全レイヤー共通の単純なコンボ8個(F10は同日静的へ戻したので現在7個)を、静的zmk,combosからランタイムコンボの
+     * 2026-12-15: 全レイヤー共通の単純なコンボ8個を、静的zmk,combosからランタイムコンボの
      * 既定値(cormoran,runtime-combo-defaults)へ移した。4mple Keeb Studio / DYA Studioに表示・編集でき、
-     * 設定消去後もこの既定値に戻る。Mac/Win別の8個(layers指定あり)は、ランタイムコンボがdefault-layer
-     * (&df DF_SEL)のレイヤー判定を拾えない(2026-11-20確認)ため上のzmk,combosに残す。
+     * 設定消去後もこの既定値に戻る。(Mac/Win別の8個も同日、下の後半で移した。旧記述: 「ランタイムコンボがdefault-layer
+     * (&df DF_SEL)のレイヤー判定を拾えない(2026-11-20確認)ため静的に残す」)
      * timeout-ms等は省略し、Keebの「判定時間 → 同時押し(コンボ)」の全体設定に従う。
      */
     runtime_combo_defaults {
@@ -108,6 +75,26 @@
         combo_emoji { display-name = "Emoji"; key-positions = <1 3>; bindings = <&kp LG(DOT)>; };
         combo_tab { display-name = "Tab"; key-positions = <11 12>; bindings = <&kp TAB>; };
         combo_scroll { display-name = "Scroll"; key-positions = <36 37>; bindings = <&mo 5>; };
+
+        /*
+         * 2026-12-15: Mac/Win別のコンボ(スクショ・半角英数/ひらがな・戻る/進む)とF10も静的zmk,combosから移し、
+         * 静的コンボは廃止した。11/20時点ではランタイムコンボがMacモード(default-layer)を判定できなかったが、
+         * 4mple v2.1.1系の新ファームでは、Mac Layer限定の試験コンボ(X+C)がMacでだけ発動しWinでは発動しない
+         * ことを実機で確認した。キーを共有するコンボ(J/K/L)が静的とランタイムに分かれるとF10(J+L)が
+         * 発動しなかったため、すべてランタイム側にそろえる。
+         * slot 7〜9は、Keebで削除したF10・試験コンボの「削除済み」上書きが残っている可能性がある
+         * (削除済みスロットは既定値を抑止する)ため空け、10番から割り当てる。
+         */
+        combo_f10 { slot = <10>; display-name = "F10"; key-positions = <16 18>; bindings = <&kp F10>; };
+        combo_ss_mac { slot = <11>; display-name = "Screenshot (Mac)"; key-positions = <3 4>; bindings = <&kp LC(LS(LG(N4)))>; layers = <MAC>; };
+        combo_ss_win { slot = <12>; display-name = "Screenshot (Win)"; key-positions = <3 4>; bindings = <&kp PRINTSCREEN>; layers = <0 1 2 3 4 5>; };
+        combo_ime_mac { slot = <13>; display-name = "IME (Mac)"; key-positions = <12 13>; bindings = <&kp LG(SPACE)>; layers = <MAC>; };
+        combo_ime_win { slot = <14>; display-name = "IME (Win)"; key-positions = <12 13>; bindings = <&kp GRAVE>; layers = <0 1 2 3 4 5>; };
+        /* J/K/Lは普通の文章で続けて打ちやすいため、11/27からの timeout 90ms / prior-idle 150ms を引き継ぐ */
+        combo_back_mac { slot = <15>; display-name = "Back (Mac)"; key-positions = <16 17>; bindings = <&kp LC(LEFT)>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        combo_fwd_mac { slot = <16>; display-name = "Forward (Mac)"; key-positions = <17 18>; bindings = <&kp LC(RIGHT)>; layers = <MAC>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        combo_back_win { slot = <17>; display-name = "Back (Win)"; key-positions = <16 17>; bindings = <&kp C_AC_BACK>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
+        combo_fwd_win { slot = <18>; display-name = "Forward (Win)"; key-positions = <17 18>; bindings = <&kp C_AC_FORWARD>; layers = <0 1 2 3 4 5>; timeout-ms = <90>; require-prior-idle-ms = <150>; };
     };
 };
 
