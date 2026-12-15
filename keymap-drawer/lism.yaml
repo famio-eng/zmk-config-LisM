@@ -399,14 +399,6 @@ combos:
 - p: [12, 13]
   k: Gui+$$mdi:keyboard-space$$
   l: [Mac Layer]
-- p: [0, 1]
-  k: $$mdi:keyboard-esc$$
-- p: [8, 9]
-  k: {t: '$$mdi:backspace$$', type: backspace}
-- p: [7, 8]
-  k: $$mdi:backspace-reverse-outline$$
-- p: [6, 7]
-  k: Ins
 - p: [16, 17]
   k: Ctl+$$mdi:arrow-left-bold$$
   l: [Mac Layer]
@@ -425,6 +417,14 @@ combos:
 - p: [17, 18]
   k: AC FORWARD
   l: [Default Layer, Mouse Layer, Number Layer, Mark Layer, Device Layer, Scroll]
+- p: [0, 1]
+  k: $$mdi:keyboard-esc$$
+- p: [8, 9]
+  k: {t: '$$mdi:backspace$$', type: backspace}
+- p: [7, 8]
+  k: $$mdi:backspace-reverse-outline$$
+- p: [6, 7]
+  k: Ins
 - p: [1, 3]
   k: Gui+.
 - p: [11, 12]
