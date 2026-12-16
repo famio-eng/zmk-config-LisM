@@ -56,9 +56,10 @@ manifest:
       revision: main
     # 2026-12-15: cormoran main (d9490e7) + fix: 完成したコンボを選ぶ時にレイヤーを確認する
     # (同じキーのMac用/Win用コンボで、スロット番号の小さい方が常に発動していた)
+    # 2026-12-16: + fix: コンボ候補でないキーで保留を解く時、そのキーも保留の後ろに並べて再送(「こ」→「おｋ」の順序逆転)
     - name: zmk-feature-runtime-combo
       remote: famio-eng
-      revision: d1d4ece535b3820a184479743d84623db229e6e1
+      revision: 586481d3bb608e7ad5ade0716123494dceda70ee
       import: true
     - name: zmk-feature-runtime-macro
       remote: cormoran
